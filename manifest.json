@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:23:34.8887848Z",
+  "generatedAt": "2026-12-19T21:07:55.1039743Z",
   "files": [
     {
       "path": "BepInEx/BepInEx.zip",
@@ -945,6 +945,11 @@
       "path": "BepInEx/plugins/Test.dll",
       "size": 6656,
       "sha256": "71ea39a0a110afc4a1e0ae2896896540daa8de813702d5972720ea3187ad264a"
+    },
+    {
+      "path": "BepInEx/plugins/UnrealGuardClient.dll",
+      "size": 7680,
+      "sha256": "7ba156737874f438e7a21575504e216008fe0aae8f9c4341fdb4b2b5f2e9e88a"
     },
     {
       "path": "BepInEx/unity-libs/UnityEngine.AIModule.dll",
