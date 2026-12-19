@@ -1,0 +1,1260 @@
+{
+  "generatedAt": "2026-12-19T20:23:34.8887848Z",
+  "files": [
+    {
+      "path": "BepInEx/BepInEx.zip",
+      "size": 18029618,
+      "sha256": "463e1ddaaa428d2bef76f22d7c80b30fb684730325f395b2d176c552993ff09c"
+    },
+    {
+      "path": "BepInEx/ErrorLog.log",
+      "size": 128,
+      "sha256": "134596d854fa199682ae008c06f7f3c3af823395fab6dd0919e1e251eda5b8e7"
+    },
+    {
+      "path": "BepInEx/LogOutput.1.log",
+      "size": 76655,
+      "sha256": "38ef9c08d692b850a79ff128ffa3e8a967282d38c711ac8ded41deaf1bed3e79"
+    },
+    {
+      "path": "BepInEx/config/BepInEx.cfg",
+      "size": 6607,
+      "sha256": "8138ad071ef32eb5701a762690edddf47794262be11073d57ce4a245834eb1e8"
+    },
+    {
+      "path": "BepInEx/config/RuntimeUnityEditor.cfg",
+      "size": 4688,
+      "sha256": "920da773c64d1663c505a21d7e1e08b4e4b8b7904d6f176a6989509ba9a90528"
+    },
+    {
+      "path": "BepInEx/config/com.dragorust.optimization.cfg",
+      "size": 495,
+      "sha256": "85b2d58b4becd939d390ed06648d6318444bd8bb8786de3b86bb1bceb0b17f0a"
+    },
+    {
+      "path": "BepInEx/config/config.ini",
+      "size": 165,
+      "sha256": "ff7c299dee828e0c536324e92fb3e00e402a95b80e7e40afca8a8ee2829b03a8"
+    },
+    {
+      "path": "BepInEx/config/loading_bg.png",
+      "size": 641130,
+      "sha256": "1cedd103d47f22d112155d3a57c3d7f347640ad001e7e9ebc6b6c14c826b89b2"
+    },
+    {
+      "path": "BepInEx/core/0Harmony.dll",
+      "size": 264192,
+      "sha256": "64c0107e10f57d34ec2f8097fcb04e3face1b06d6fc77a3df347c6bea06c43dd"
+    },
+    {
+      "path": "BepInEx/core/AsmResolver.DotNet.dll",
+      "size": 486912,
+      "sha256": "d85eaa0e01e513469baf38d383bbf7e1c00874999c13a740721ee9798c18e73b"
+    },
+    {
+      "path": "BepInEx/core/AsmResolver.PE.File.dll",
+      "size": 39424,
+      "sha256": "2458656cfa416876b192421603ed92b64a985dd1395cabdf2c46af0314b54f02"
+    },
+    {
+      "path": "BepInEx/core/AsmResolver.PE.dll",
+      "size": 312832,
+      "sha256": "d311dcf58901db2c515ad6e4a5555018371e4f30a78fb31caa6b1131171bb8ce"
+    },
+    {
+      "path": "BepInEx/core/AsmResolver.dll",
+      "size": 56832,
+      "sha256": "e84aeef5d63d26729d4ca5cf80abf6ef8376bec2f2370c5f97544225f2640053"
+    },
+    {
+      "path": "BepInEx/core/AssetRipper.CIL.dll",
+      "size": 28160,
+      "sha256": "bd8c2e660001b11f8c92885bec3d56611141595c23f3a3adef1cb8a95a7e9caa"
+    },
+    {
+      "path": "BepInEx/core/AssetRipper.Primitives.dll",
+      "size": 28672,
+      "sha256": "9802b9d85771985ae60780a945705d2da830bc6a3a0bcc4655a2e94a39b82d79"
+    },
+    {
+      "path": "BepInEx/core/AssetRipper.VersionUtilities.dll",
+      "size": 20992,
+      "sha256": "902a6e284952af51756914fe5a5972be40d8c949f8c55e4cd3b7b0fae8d49251"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Core.dll",
+      "size": 132096,
+      "sha256": "eacbfa1ecc2fe229d386a0c75b344ed3bb2ba017ee084bc8b8d17ff93ce2b436"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Core.xml",
+      "size": 89834,
+      "sha256": "1a19ea693c0c2549d35b95b04e4a5f51b419a43a0fc4bfeb998349ecb80b5762"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Preloader.Core.dll",
+      "size": 51712,
+      "sha256": "81024395c0ea4dcf29277fdffb1b65cfe1acf6cfbd2b91c2cadd58d6b9ea90c3"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Preloader.Core.xml",
+      "size": 16386,
+      "sha256": "f7e68941a96a6bbb42237b428f0b38077ac139597ac24c7cbb51e661f51ae3f1"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Unity.Common.dll",
+      "size": 12288,
+      "sha256": "8cee1c013a16844297632bf3e8ae1f992a534e09b8dc76e7abfd949ab9af31a8"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Unity.Common.xml",
+      "size": 1196,
+      "sha256": "d3164c64d07fffbd4e5a28dd4a7201d4971bf15f5d471fc919d4707009fc9114"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Unity.IL2CPP.dll",
+      "size": 75776,
+      "sha256": "959e15c0b1d8cc57f44dba3f5b228711f64ef2c7d8c450a4cca3febb062d17f9"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Unity.IL2CPP.dll.config",
+      "size": 456,
+      "sha256": "ea4436344d4cc4c29f3382655c99828ace3df659107cb2e6b985227027e48cd6"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Unity.IL2CPP.xml",
+      "size": 1846,
+      "sha256": "1dc768a64b78e9a409d3ea420e62e884c883ed488eecf204b71c2ef4e337ad31"
+    },
+    {
+      "path": "BepInEx/core/Cpp2IL.Core.dll",
+      "size": 305152,
+      "sha256": "bd94848606a9258a10bc91a9c387984a9b35b31c3c3d54ad8f71c307d7c811d5"
+    },
+    {
+      "path": "BepInEx/core/Disarm.dll",
+      "size": 97280,
+      "sha256": "15e4c49f00865b8a13dd75f4b2c66486c32f5eb28fb630023fb495db320ac93b"
+    },
+    {
+      "path": "BepInEx/core/Gee.External.Capstone.dll",
+      "size": 293376,
+      "sha256": "c52e2ac8d02a630dba7f2a31a0437463a88437917dd1aa2f39e7949c8d2ca98f"
+    },
+    {
+      "path": "BepInEx/core/Iced.dll",
+      "size": 1886720,
+      "sha256": "1f4b7851d77310880f1e279aecc0d7cc4d876027dc490779c7196e93f17bfda7"
+    },
+    {
+      "path": "BepInEx/core/Il2CppInterop.Common.dll",
+      "size": 40448,
+      "sha256": "957677521e2299dbca8a6aa04e6637db3654e0a642daec955a7dbe72fc51ad07"
+    },
+    {
+      "path": "BepInEx/core/Il2CppInterop.Generator.dll",
+      "size": 177152,
+      "sha256": "6d2e7e9495405bf2d0bc4fc769968c6fb4e98e3acae919765890e6d1adc94090"
+    },
+    {
+      "path": "BepInEx/core/Il2CppInterop.HarmonySupport.dll",
+      "size": 24576,
+      "sha256": "7479d788737e0ddd087f193855a30497ae0a2f2d141d19bdd8627afd5b350c2d"
+    },
+    {
+      "path": "BepInEx/core/Il2CppInterop.Runtime.dll",
+      "size": 274944,
+      "sha256": "f78ab0220fd452b70145ab6a94b73dc93dec157d5621eadad0371d1a633d6738"
+    },
+    {
+      "path": "BepInEx/core/LibCpp2IL.dll",
+      "size": 251392,
+      "sha256": "193695c3f7d35c7384c62675023419a15227fc0c40fef832a64ff430ef51da68"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Mdb.dll",
+      "size": 39424,
+      "sha256": "61637f9940e5e336571cbf945be0f36d6d6050e06288df0f0232d93b26f0bde7"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Pdb.dll",
+      "size": 89600,
+      "sha256": "a5249a04ad8fd7dfd47e4d0a620aed0f7eb6051e1ddec102c541ca3e12f6e2a8"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Rocks.dll",
+      "size": 24576,
+      "sha256": "273292babd45f9f34de5054bd9cdfe1d859a7dbf6f4ad5974fe4ead70698ed5b"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.dll",
+      "size": 356864,
+      "sha256": "769a59793d4b8885bbbfbc5aee8f57a0d4e34d275c56c60c03994309b87f67e9"
+    },
+    {
+      "path": "BepInEx/core/MonoMod.RuntimeDetour.dll",
+      "size": 112640,
+      "sha256": "ca675e4094697fc0d14d074bc7f40d1106f7b48e1fd6be60d2711c3e0d9b0a29"
+    },
+    {
+      "path": "BepInEx/core/MonoMod.Utils.dll",
+      "size": 193024,
+      "sha256": "d6e16a47c06c02e62d2aab3d5f24a2f79db96c0cd8d386f13774745a002160b7"
+    },
+    {
+      "path": "BepInEx/core/RuntimeUnityEditor.Core.IL2CPP.dll",
+      "size": 323584,
+      "sha256": "87f9fa24940f2dcd56c60527b92866383c272f2f999b74fe1ec40a99a12d36e5"
+    },
+    {
+      "path": "BepInEx/core/RuntimeUnityEditor.Core.dll",
+      "size": 1489408,
+      "sha256": "943ae8bab9e327beece2539af92925d0165c8aa842efddac40009aa3c92f9323"
+    },
+    {
+      "path": "BepInEx/core/SemanticVersioning.dll",
+      "size": 34816,
+      "sha256": "a5b57607225a0ebde049e93469f49e5b2d07a7d602a03864ce3a72ccf57103a2"
+    },
+    {
+      "path": "BepInEx/core/StableNameDotNet.dll",
+      "size": 27136,
+      "sha256": "886504c7b33178cb57722d72b3c413947349a4e8553573720c99e2f941455352"
+    },
+    {
+      "path": "BepInEx/core/UniverseLib.IL2CPP.Interop.dll",
+      "size": 2853888,
+      "sha256": "4e8e67c074cc9ffd409e6e7ae6c6e54f70043500c397dc0becdfa9db251d2721"
+    },
+    {
+      "path": "BepInEx/core/UniverseLib.IL2CPP.Unhollower.dll",
+      "size": 2852352,
+      "sha256": "12d83afce7436aed48667db6585496f91352ad0de7bf39278c441364fa3970bd"
+    },
+    {
+      "path": "BepInEx/core/UniverseLib.IL2CPP.dll",
+      "size": 2852352,
+      "sha256": "efdc0596c03dd3b1df1a036cf740ee80bdd1fe0a2930e9c006cd13370481a37d"
+    },
+    {
+      "path": "BepInEx/core/WasmDisassembler.dll",
+      "size": 20992,
+      "sha256": "421fb4075d8be9700cea8dbd9c973a947311f4d27291ca6fd718f184a5fe2c18"
+    },
+    {
+      "path": "BepInEx/core/dobby.dll",
+      "size": 205312,
+      "sha256": "8015de7d867245a1095d13947a63763878e4cf5fd3d3089b63cc39200b055ded"
+    },
+    {
+      "path": "BepInEx/interop/Assembly-CSharp-firstpass.dll",
+      "size": 706048,
+      "sha256": "640cd342502405ffc6f068aeea36f12dbcc747e42febc0bf10f4539a42b3306b"
+    },
+    {
+      "path": "BepInEx/interop/Assembly-CSharp.dll",
+      "size": 13374976,
+      "sha256": "ff25363bc247b3374b8d071b63800acd442f4d74c7957aa2a2e6a9289107ff36"
+    },
+    {
+      "path": "BepInEx/interop/CurvedTextMeshPro.dll",
+      "size": 9728,
+      "sha256": "b38d914bf125867fd1fa0c9b85b53418595491e34fd7106380603c391ea3ff27"
+    },
+    {
+      "path": "BepInEx/interop/DelaunayER.dll",
+      "size": 10752,
+      "sha256": "dbf123b25940ecd9192529f7434a1b66e51d66acb1d1d1cefb194f13583f3c8c"
+    },
+    {
+      "path": "BepInEx/interop/EZhex1991.EZSoftBone.dll",
+      "size": 64512,
+      "sha256": "fecb312b4e58681bea8532d39abd3c9c59dd7647168fdbfd753ea8018b81a0bc"
+    },
+    {
+      "path": "BepInEx/interop/EasyAntiCheat.Client.dll",
+      "size": 63488,
+      "sha256": "669e4ad9eb4710b4b871c4efa309e0106b81a1105159493ea51a28a478184b99"
+    },
+    {
+      "path": "BepInEx/interop/EasyRoads3Dv3.dll",
+      "size": 1409536,
+      "sha256": "b600060e9180f467e46bed009ce203c2da2a5014ff4acfb2723d86708cdff695"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.BurstCloth.dll",
+      "size": 52736,
+      "sha256": "ed4a460f117e3a24cdae93413e94eef726c4fc44a60f8afe25cd7441f5c6c149"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.Console.dll",
+      "size": 57856,
+      "sha256": "7e17af91e11a1c8ee81cd8dd559d9a282cef585177a01fd572c01827b541825f"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.GoogleSheets.dll",
+      "size": 10752,
+      "sha256": "13ccd4ec7b99e466de5410bd527e6869841216c9099dfbfcff6133e1f0024d70"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.Input.dll",
+      "size": 22016,
+      "sha256": "9bd9a63277aa4b1a56154ef45573ecb95e243e9d730aa26f5319efbd13f259a9"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.Network.dll",
+      "size": 132096,
+      "sha256": "9ef13a8142402ff35334f756e0aa5c5f6e83ca800ac4c7dcf047cfb277a4c55b"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.Raknet.dll",
+      "size": 51200,
+      "sha256": "236fc4d853e5b7b68b9152917c412e0a3bd39814f68c4083241910eca86738f1"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.Rcon.dll",
+      "size": 12800,
+      "sha256": "f31dfd01242c736fef1ec80e673e1fe45ce215b8e7bb058a6d57b477a8971540"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.Skeleton.dll",
+      "size": 27136,
+      "sha256": "2f4256524ba0525d3beb326735c4b99b2e7de6a21f925d671081461acd02a7a6"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.Sqlite.dll",
+      "size": 43520,
+      "sha256": "be11a10672a1ee164b34514d676e4c0a4c97db653e1f162a8297f98505d17774"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.SteamNetworking.dll",
+      "size": 29696,
+      "sha256": "66f51e8b58db230414d19faadc962a5f59cba74a601f5d3ba74c4d725145d620"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.Steamworks.Win64.dll",
+      "size": 1062400,
+      "sha256": "11ec294d95021c8181e49c146606e3a49b53c242b141b3da80c46f4d05bafdfd"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.System.dll",
+      "size": 173568,
+      "sha256": "ada521ef93967a816ff840db993c457abf66b4aa06a7ec6d03744b57ccc7f71e"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.Unity.dll",
+      "size": 241664,
+      "sha256": "47c9774860817c4ab1ad85af75337a1cbab6e4d56bea1dac22b5e195ab72d65a"
+    },
+    {
+      "path": "BepInEx/interop/Facepunch.UnityEngine.dll",
+      "size": 381440,
+      "sha256": "760239b94e50933899c575c71ec8baa4d6ba1bc7d7fefd9331bf06bb7b07aecf"
+    },
+    {
+      "path": "BepInEx/interop/Fleck.dll",
+      "size": 114176,
+      "sha256": "a81b4d8c5445a454c11d48b0b02ef47a71ca18d4e7092015761d1f062ae6d810"
+    },
+    {
+      "path": "BepInEx/interop/GA.dll",
+      "size": 246784,
+      "sha256": "362d7102a1ecd871db6a61e252b28f82269ec0f5c10bc603f33375796424755e"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppI18N.CJK.dll",
+      "size": 99328,
+      "sha256": "9bdec966fc07a389060bd53671b8884867f11920367b0acd5dead7edf9881980"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppI18N.MidEast.dll",
+      "size": 24576,
+      "sha256": "1f3a6c4acf1264f4bb09301405dcdc6f0ef4fb76b5fbe502d0d6e9feee566ebf"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppI18N.Other.dll",
+      "size": 40960,
+      "sha256": "b78679d37250c14bc5df7719dbfd64d9cdf3e1ea05a56d3c2b68be262399ce24"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppI18N.Rare.dll",
+      "size": 76800,
+      "sha256": "97f41637d6031baf93844cfd8a006fc10df29b485f791d176dfd49ff9cebd405"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppI18N.West.dll",
+      "size": 38400,
+      "sha256": "599727d9a4be5a24d80586dc5cd6772c8e57a0759945e667a9336ee3b3737eb2"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppI18N.dll",
+      "size": 40448,
+      "sha256": "925f0e0aa2f6f8a1394fa9c05a9679334d7360c297f4dfd5373bd76b1181672f"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppMono.Data.Sqlite.dll",
+      "size": 247296,
+      "sha256": "759179e52c5a5818186678f27a6b5ca7c736dabcb476601d2c5a58efca7e9ccd"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppMono.Security.dll",
+      "size": 262656,
+      "sha256": "1eb9cbced0112343928cf49633094d046826d2e7e4ff26f917be68819a349b06"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Buffers.dll",
+      "size": 17408,
+      "sha256": "9a10b3f5114c1fe3ff47946532701f1ab580fa22b26b133a0fca83f55d28c50a"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Configuration.dll",
+      "size": 11264,
+      "sha256": "5d2efb062a07c36c0acea4d417afef85e65a89696f81dc86b4dc3440b2c6a7a5"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Core.dll",
+      "size": 275968,
+      "sha256": "d0c39be21a8069ad004879e847f6807c4a98e8ef7e6b2ab3d05df5575302930e"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Data.dll",
+      "size": 1683968,
+      "sha256": "a01634fc3a0d1521d034ff7575d0e084df9dbc688326000d56ac8b1feea6bab7"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Diagnostics.StackTrace.dll",
+      "size": 2048,
+      "sha256": "c78de38ebc53007dd01e3cd05d34e335f3aa8da71fe6dfd362817a5baa138286"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Globalization.Extensions.dll",
+      "size": 2048,
+      "sha256": "c3c58ab5f03045f55124cfcfd3e6fc6c4b80ecf4df626293278bc74b6bb6d89e"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.IO.Compression.dll",
+      "size": 2048,
+      "sha256": "b04acfc5b19f01742ca2b6731b38e5f235508327ae19f26fa67b611473e1bd27"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Memory.dll",
+      "size": 30720,
+      "sha256": "7f25a589060aadc2dff6c6ba00662e7537a35f2108ac82d46460bc7e3241dfc6"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Net.Http.dll",
+      "size": 248320,
+      "sha256": "e65dbac9904fd93bb3c92c2085ab5adbe4b599d7da7863e9424af253b48911f9"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Numerics.dll",
+      "size": 60416,
+      "sha256": "417dbc0376715a818a8290cb86c0713909098eb5d5528fa3d7b5d28651c3f0fc"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Runtime.CompilerServices.Unsafe.dll",
+      "size": 9216,
+      "sha256": "600d3de840e75fbd9d252a690ce0d24638649c8d775d6a4598f567d4c8519954"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Runtime.Serialization.dll",
+      "size": 7680,
+      "sha256": "05711809b8037ffffb64789bc8910917991dbdf1ec98a04151a54e18ebced537"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Runtime.dll",
+      "size": 2048,
+      "sha256": "c4b3475c5fb7befacc5e7383174473da64427b1294639bb620fc3d1858472e75"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Threading.Tasks.Extensions.dll",
+      "size": 35328,
+      "sha256": "fdfa4808c77d2f10cddd0c461a1e046dbae861dec1a85eeec6c80469333fa0c2"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Transactions.dll",
+      "size": 29696,
+      "sha256": "178b39f09d084c84316f22ed14e5cb8225aeb175e1d84cf09562c4b7a33c1b39"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Xml.Linq.dll",
+      "size": 114176,
+      "sha256": "43d892585ed6091bf6cc2e34df72ddf1a5145f9f98baa80f6fd0a3bcf25a8fae"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.Xml.dll",
+      "size": 3237888,
+      "sha256": "8fb13b2fcc0e52d6fd0f0378f3fcdcdca559c168dbb83ef8eff7a49410734bf1"
+    },
+    {
+      "path": "BepInEx/interop/Il2CppSystem.dll",
+      "size": 2414080,
+      "sha256": "b02427a31ec24789dbc520b917288bcd970f0f6dbcccaa9a398980ae2b15a1b0"
+    },
+    {
+      "path": "BepInEx/interop/Il2Cppmscorlib.dll",
+      "size": 6239232,
+      "sha256": "0c89852f6195c92d6e9401a16caa4fdef1ff7aa406fd2ee412a0fb34424b0dc1"
+    },
+    {
+      "path": "BepInEx/interop/Ionic.Zip.Reduced.dll",
+      "size": 123904,
+      "sha256": "f51427d8c5c714484f6245e4d01d98f387eb2f993f6a47ed3137c0f8bf840168"
+    },
+    {
+      "path": "BepInEx/interop/LZ4.dll",
+      "size": 64000,
+      "sha256": "b863571acfa6fd8b69580c5f144f25c10e714254c7332166ae28531c098e8e97"
+    },
+    {
+      "path": "BepInEx/interop/LZ4pn.dll",
+      "size": 28672,
+      "sha256": "de1ba1ca5287348152c7e0839303b8c2574c04e38c4987b7544f5595d7c01416"
+    },
+    {
+      "path": "BepInEx/interop/MP3Sharp.dll",
+      "size": 219136,
+      "sha256": "7612070d2512ec3c28027b7b7752fad45fd2ca3d485fd4dbfbcde78a5b238b5f"
+    },
+    {
+      "path": "BepInEx/interop/Melanchall.DryWetMidi.dll",
+      "size": 474112,
+      "sha256": "6f580eb611e0b97dee9df5861bd89882ad839a1bd3cc6849bc825dd987256733"
+    },
+    {
+      "path": "BepInEx/interop/MethodAddressToToken.db",
+      "size": 1274648,
+      "sha256": "ef3640b867b903bd7439fcd32ae35f9b28d763fb441348d0e307417f7e8e3878"
+    },
+    {
+      "path": "BepInEx/interop/MethodXrefScanCache.db",
+      "size": 24621856,
+      "sha256": "46acedb73abc5b01ad55fb879fa518615fb1f79d94225df53f16b981e8568c73"
+    },
+    {
+      "path": "BepInEx/interop/MidiJack.dll",
+      "size": 27136,
+      "sha256": "34d8c633a4b2cf48610fde6db734d22bf75e82858fdf1ef0ac8171ccedf6556a"
+    },
+    {
+      "path": "BepInEx/interop/NewAssembly.dll",
+      "size": 23040,
+      "sha256": "ffa85c767843071124679d5faaaf3557fb8a1f166b2b6ffe00d2fd897689622f"
+    },
+    {
+      "path": "BepInEx/interop/Newtonsoft.Json.dll",
+      "size": 1050112,
+      "sha256": "a3e6134452e0d666941704252a38ecc2a4181c4f007eda97046e727ad0f328bc"
+    },
+    {
+      "path": "BepInEx/interop/Rust.Data.dll",
+      "size": 3109888,
+      "sha256": "71c3801242b534a0422fb710d91318a7d3a9ced0cfea00cd56682a754e8a9366"
+    },
+    {
+      "path": "BepInEx/interop/Rust.Demo.dll",
+      "size": 32768,
+      "sha256": "426125f4567c8f7a7935e9a9ff8f88c2f1ba2f3b5cc8a6594b5ff8058e0aac3a"
+    },
+    {
+      "path": "BepInEx/interop/Rust.Global.dll",
+      "size": 211968,
+      "sha256": "65ce8d534f32ae1a3aaaf00a6024999f55de9a6c278e8205f0caffef0e14acae"
+    },
+    {
+      "path": "BepInEx/interop/Rust.Localization.dll",
+      "size": 9216,
+      "sha256": "40a3e4e50b571af2eedc721f61ce42f0286ea654d1b758d7dc4c5cebef967fad"
+    },
+    {
+      "path": "BepInEx/interop/Rust.Platform.Common.dll",
+      "size": 64000,
+      "sha256": "c121662dac539e3ff443a4e28c123010f0fb63488afb9c0a8519992c34daa298"
+    },
+    {
+      "path": "BepInEx/interop/Rust.Platform.Steam.dll",
+      "size": 91136,
+      "sha256": "8641b8e82eb3338d43859b3aa3a5d235107febc805e1b8fbd0826b48559e0db6"
+    },
+    {
+      "path": "BepInEx/interop/Rust.Platform.dll",
+      "size": 9216,
+      "sha256": "a3ee376aaa62ce573e86faefb519afa023b15ee98a899fd663f5b7c5c988515e"
+    },
+    {
+      "path": "BepInEx/interop/Rust.RGB.dll",
+      "size": 119296,
+      "sha256": "2fc98b82ea26ff1f4919faf1024597fba15b607f8d820de10887cd2f49942d56"
+    },
+    {
+      "path": "BepInEx/interop/Rust.UI.dll",
+      "size": 302592,
+      "sha256": "b4f90f5df6148aab68b6f86dc211df57d3b56e8dc6cdb36db1df6fa2458cbee8"
+    },
+    {
+      "path": "BepInEx/interop/Rust.Workshop.dll",
+      "size": 330752,
+      "sha256": "ab78e64490249ebd61db1fc69a434a3f393853d35a429f7482d4b9eff14ebc5b"
+    },
+    {
+      "path": "BepInEx/interop/Rust.World.dll",
+      "size": 29696,
+      "sha256": "548ce28c2d357c5a1e488e9f287bbfc5c95c3d2472f1be1db68d2b9ca98d3949"
+    },
+    {
+      "path": "BepInEx/interop/Unity.Mathematics.dll",
+      "size": 54272,
+      "sha256": "ba34ea7fff106e11e0f17292fa2a7082240a42a6e3211f9dff02a2b1552c4647"
+    },
+    {
+      "path": "BepInEx/interop/Unity.TextMeshPro.dll",
+      "size": 717312,
+      "sha256": "e40f2ad6d076366826f5708e7e14e494d1b0bde86de154b45d30f74aae2bc88a"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.AIModule.dll",
+      "size": 97792,
+      "sha256": "a74b7d1a54f42f50036712993dde44f9c08ff295a6092610d3492bfd6abf9d3e"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.ARModule.dll",
+      "size": 4096,
+      "sha256": "e9181abf073901f27fc32d53d0646e629296ff17c9a4a6abdcaa968e89fcfb90"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.AccessibilityModule.dll",
+      "size": 3072,
+      "sha256": "79f1e82ab0240f8352c2b07b440af7d9f4f087d5e636ec68408481b698bc34f6"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.AndroidJNIModule.dll",
+      "size": 122368,
+      "sha256": "d5b155389c38e1eba299472fcd4fec1cf7e6913421c3dc20a41da82ecb4d31b6"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.AnimationModule.dll",
+      "size": 353280,
+      "sha256": "ced47dfd039a41e3d2227300a6c29d8cd845d670cbb8fbcdfff956604718384f"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.AssetBundleModule.dll",
+      "size": 29184,
+      "sha256": "aa85616fba5e99a1d1a800c4e82a7fc62378a921fdf78b2bfb23d537da2014e8"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.AudioModule.dll",
+      "size": 151040,
+      "sha256": "513c4f42ff5443fbfa2653494335c6e867475edc92cc71780f2d2fa011f721ee"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.ClothModule.dll",
+      "size": 23552,
+      "sha256": "1de99449e08fa87fd18cdf79fb47f31d949b1b1eef201659f1ee272ca83a72b4"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.ClusterInputModule.dll",
+      "size": 6144,
+      "sha256": "8641c6a3fede1a9e1de4798bdc5fe30397572ed9376d31f667b85b88f99d8396"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.ClusterRendererModule.dll",
+      "size": 3072,
+      "sha256": "4814b0ba5f7f8321b6c3017dc5f93152b521ef999bb4f31715f58a85eccfeeb7"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.CoreModule.dll",
+      "size": 2515968,
+      "sha256": "cd77a4ad1065d3483d0aa8d3e7daadf1097b821ee9200feab2f48c6eab36f8d1"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.CrashReportingModule.dll",
+      "size": 4608,
+      "sha256": "3a06149d890e9ca9e7a866ea658756fb7ee831ccd3ca7e9e2e78f96f19ff4863"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.DSPGraphModule.dll",
+      "size": 10240,
+      "sha256": "f414c09029dabd2789a11292a428f1a6da4c2a1e7423e1f6b0c6cb682947606d"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.DirectorModule.dll",
+      "size": 16896,
+      "sha256": "510478f5260df588b944ee5bec9f3e79091659d452ef780e6aaddc23463a3bf3"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.GameCenterModule.dll",
+      "size": 9728,
+      "sha256": "82768dcb2940b5248b371bfba0a24279f9d5ddc1083e04e470b8ba3579cc2c4c"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.GridModule.dll",
+      "size": 12800,
+      "sha256": "6d9cdeb754b1060ecd399246b013b5cfd3ae7c1f867f81417a9e37d3a6756e60"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.HotReloadModule.dll",
+      "size": 2048,
+      "sha256": "03cb84bd3ebcd61c69b242ce8a21665e5f179a15f7b0147b313cc4102ab94e12"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.IMGUIModule.dll",
+      "size": 395264,
+      "sha256": "8c556b734316fb3f07d56a53c34a7a5de977c022469f1f1afb4e8cb82acf8630"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.ImageConversionModule.dll",
+      "size": 9728,
+      "sha256": "02df2ac29fd61598f51a19079d04b38b94cefc7e81d1cfbe3c109af8f98125bb"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.InputLegacyModule.dll",
+      "size": 45568,
+      "sha256": "ff8a6270e38b74f483fe91ad612ec7c8c2fdf352e2b7c9d0fa6a7a411f9dce14"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.InputModule.dll",
+      "size": 12288,
+      "sha256": "e576edef9acacc025c0750094f32af7598765c035d9efce329321457a4afa04f"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.JSONSerializeModule.dll",
+      "size": 6144,
+      "sha256": "4402927e14aec6642f9dcc058c0129ebb1c0a2e315d06ab2d6c177ecd7e20a73"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.LocalizationModule.dll",
+      "size": 4608,
+      "sha256": "33367ba2c4cb55938a93a39892df54f6c2befb281f7d42408aa1add05844413f"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.ParticleSystemModule.dll",
+      "size": 154112,
+      "sha256": "4df76374596b9b6078624bb34270d3ee7d25ac47aa218725dc9e8774c63c4546"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.PerformanceReportingModule.dll",
+      "size": 3072,
+      "sha256": "03f42d42539a46f26fa2e0e3bdf81166a513045b7b17e36b26784074b71cf22a"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.Physics2DModule.dll",
+      "size": 240640,
+      "sha256": "5186e167fdaf9eb51cb875c38df40e43d0428353bb59f8f96640d8f300e3ba66"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.PhysicsModule.dll",
+      "size": 248832,
+      "sha256": "8d707cf95875e0c7d997b4b43d590f273768cffca5f74e14b8070612658ee204"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.ProfilerModule.dll",
+      "size": 2048,
+      "sha256": "29132ab8da9b9f89231ffaa148a1fc4b23db096e3b28a05ff837f907705d6737"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.ScreenCaptureModule.dll",
+      "size": 5120,
+      "sha256": "5e17366e48302b8619ece97c20953c1a62b82fe5e2a467409fa443af75900d3c"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.SharedInternalsModule.dll",
+      "size": 34816,
+      "sha256": "fff1e1d122d4ed3b5e02df2da8e9a117c376c669e0a0890b047cb20bd3cb5c80"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.SpriteMaskModule.dll",
+      "size": 7680,
+      "sha256": "29b4b621266f41c4a29d9654403c3ecc6b438330d356f24c61f4bc37ef873021"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.SpriteShapeModule.dll",
+      "size": 6144,
+      "sha256": "be7b909f55410df93ccc584032496cc0efec32994ecd03b2de9d034a7fe83a21"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.StreamingModule.dll",
+      "size": 4096,
+      "sha256": "eb887a508b8ab73cfb0605c8fed3036512a4da6d99afa5802002ba1f5b9dfd50"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.SubstanceModule.dll",
+      "size": 6144,
+      "sha256": "98da341b4a8e8b07df150611fbbfd176b15137346304b640d4ce41540a0079a5"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.SubsystemsModule.dll",
+      "size": 20992,
+      "sha256": "2ca369d416766f6c1fed60408c35c0567eb4314c2aff8a998c1971b3d094b50f"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.TLSModule.dll",
+      "size": 2048,
+      "sha256": "16dcb7f414a21692b0b058da680cf6a69838bd2c407733663837c7e66c7c833a"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.TerrainModule.dll",
+      "size": 136192,
+      "sha256": "ecce8d31753810bc0c7f91e9c3f2f0be46b96dcc1f935e969c7fe3816f322767"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.TerrainPhysicsModule.dll",
+      "size": 4096,
+      "sha256": "e9d90a0d90e16d31eb6ad00f51abbc07045a76fa25bb78c7e69ff3d363d15b14"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.TextCoreModule.dll",
+      "size": 100352,
+      "sha256": "18a7de93edd54659406c1c55963fedd7489f694a0d2535c15a94c99e8341b24c"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.TextRenderingModule.dll",
+      "size": 55808,
+      "sha256": "a1c7731b08f0ae66b8bc28c668ae0b9bd41ee731c3461df840dde5a6159d3390"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.TilemapModule.dll",
+      "size": 50176,
+      "sha256": "1123291b7631f0f284958eeaba7e967b225be4faeca4676ba08ba17fe782a4d2"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UI.dll",
+      "size": 790016,
+      "sha256": "e28843182a3fa0216e17ab4e0855418b47fc906a0ad43ec157c015faac24a84b"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UIElementsModule.dll",
+      "size": 608256,
+      "sha256": "fe7a5e2afd6a080ed19c3e24ef6e7bf628046b1954d2cd0a62b9d8c1966befce"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UIModule.dll",
+      "size": 53760,
+      "sha256": "c568685f74dd3556b95ee4f680ea516fe143e1facc6d08b96d4f679cd18877b8"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UNETModule.dll",
+      "size": 69120,
+      "sha256": "1c32baadbeb3837ce4862abdcdb1f01d8b8a8ccb8b0959a65c0627b41afecada"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UmbraModule.dll",
+      "size": 2048,
+      "sha256": "b08c7028a14354662c4a80f5f936572a6f2389b8887da1962a7ae3761cbdead0"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UnityAnalyticsModule.dll",
+      "size": 58368,
+      "sha256": "b6df5ed24d09d63593bebef3685c99b514e27b7825b632940daf71eb38342aec"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UnityConnectModule.dll",
+      "size": 8704,
+      "sha256": "dccf07523b602b8bbaa988f85535072ecae6f4d437cc3822682722919da04aaf"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UnityTestProtocolModule.dll",
+      "size": 2048,
+      "sha256": "72fd07c1cde8647abe341e9aea671b1df3ce8963891d2a10146d6909b2a01ea5"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "size": 5632,
+      "sha256": "593318a634015952291fa9f0e432f354dc1277e0c61834437c3b765475b93e8e"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UnityWebRequestAudioModule.dll",
+      "size": 6656,
+      "sha256": "a26c9a4220db83faaf7eb8ab92ee015cb7816618aefa7fe5711221fdb98ba8fa"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UnityWebRequestModule.dll",
+      "size": 78336,
+      "sha256": "887373b8fec6b66dc0a294da13a49c5684960796d258ee77cfaa0ddbc1501cba"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UnityWebRequestTextureModule.dll",
+      "size": 8704,
+      "sha256": "6a55a8f647a907e361ddc1ef9f1cd87a93a2f7b99425087a8b168ab6e35e51b1"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.UnityWebRequestWWWModule.dll",
+      "size": 13824,
+      "sha256": "d67aed868ff5c1752e900efd7be5b2ed00fa7aa44ca4ebf3fad87c33f65e0f99"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.VFXModule.dll",
+      "size": 74240,
+      "sha256": "3a54c7c7ae35ee3ba2c084fba98bfd19b1f29a23d967c534696de17236843496"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.VRModule.dll",
+      "size": 55808,
+      "sha256": "763c1f778e1e00a0876d8b618006015c8285ee57589e7bb99f5ad4b878d6fbf3"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.VehiclesModule.dll",
+      "size": 13312,
+      "sha256": "adfb625298a1a8dba30a98979cbc6d2efce2c0ca94421425feccaa2f3158c976"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.VideoModule.dll",
+      "size": 71168,
+      "sha256": "21992716011c61a95ec7525808d496c87ec138f3635f762b095f491dd9caabcd"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.WindModule.dll",
+      "size": 7168,
+      "sha256": "9ac4355d424930d0ce644dc94b4495afbb8503a64e1c2a5eadbc7909058acecb"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.XRModule.dll",
+      "size": 79360,
+      "sha256": "8c550e19eac257fef7becc01b2e48048154f51d0d282f4e035c245f838f61c13"
+    },
+    {
+      "path": "BepInEx/interop/UnityEngine.dll",
+      "size": 2560,
+      "sha256": "800b262368d60bdfa0c67af561dd063cd6ea00f249b2a2d06e968044a5ba318a"
+    },
+    {
+      "path": "BepInEx/interop/assembly-hash.txt",
+      "size": 32,
+      "sha256": "a477ad9d367c3a232169a44ead2e2d844665146df4e7cf3c7dde2aa59949a7de"
+    },
+    {
+      "path": "BepInEx/interop/netstandard.dll",
+      "size": 2048,
+      "sha256": "b84cae7c2ed5d0f4bd0f6a0b713d503af0a793231d5631b6268f944aa575a46a"
+    },
+    {
+      "path": "BepInEx/plugins/CustomLoadingScreen.dll",
+      "size": 8704,
+      "sha256": "95ab17b441b8e8ccb14f1823ee135662fc3b988c1535b18633eedf238306d090"
+    },
+    {
+      "path": "BepInEx/plugins/CustomServerList.dll",
+      "size": 17408,
+      "sha256": "19c1dbce9b0af525b1f9b4a4f069fe16eb2db3fdc54247eb9f143563d482ecc7"
+    },
+    {
+      "path": "BepInEx/plugins/OptimizationTab.dll",
+      "size": 26112,
+      "sha256": "53bfb873d99290f765cc8a41837b2d847c434357df7f644e2a83a551db137ad9"
+    },
+    {
+      "path": "BepInEx/plugins/Test.dll",
+      "size": 6656,
+      "sha256": "71ea39a0a110afc4a1e0ae2896896540daa8de813702d5972720ea3187ad264a"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.AIModule.dll",
+      "size": 44544,
+      "sha256": "56b4b067badf18a3e1c438adc7d8988e91df872204546d5de6664a760204a0d3"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.ARModule.dll",
+      "size": 12800,
+      "sha256": "1ef346647fb27220e02e0ac6752b8cb5d0572c481876a5ae499799d5d9dee896"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.AccessibilityModule.dll",
+      "size": 12288,
+      "sha256": "27c81d9dc5ee8af1e6faa786b9ce4dce55fc26e06f7c9007274974a4dcc1221d"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.AndroidJNIModule.dll",
+      "size": 57344,
+      "sha256": "1a3648520d865e747947bb701fc833601943efa47ac25fb1a3403baf9b69ad85"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.AnimationModule.dll",
+      "size": 145408,
+      "sha256": "755210a00063bfac7d1aecc1386366899ddec520b7a59333a35d56e5e5b06937"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.AssetBundleModule.dll",
+      "size": 20992,
+      "sha256": "117c73d2f2d5c1dc305042a4c6234eb6604ccaef638ba9b59b39cf577ccced55"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.AudioModule.dll",
+      "size": 57344,
+      "sha256": "d42dae67434d16375e86d1410d5de19eb9652bb6a4967b1a4a7a46a52ddabad3"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.ClothModule.dll",
+      "size": 15360,
+      "sha256": "0d0054a29186e6bab97f3d87d910eaef275b1b1947cd6b3dd066afb2b9fa50de"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.ClusterInputModule.dll",
+      "size": 10240,
+      "sha256": "dde94a7a664619924ff74df8136e996abae44e79dd5915bcc4c60c8794613c50"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.ClusterRendererModule.dll",
+      "size": 9216,
+      "sha256": "af31c81061ab37ea7250140581aa172387810ab0b2ed2fc206ae6e0036d39f58"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.CoreModule.dll",
+      "size": 1005056,
+      "sha256": "069547d2c3cac32e0f8e5c0a6ea8f0c8f02287e138f4e6a1790c65fe1d9caa4c"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.CrashReportingModule.dll",
+      "size": 9728,
+      "sha256": "00d5b8c37a88ff8fc3b0d8794953251609ca2fc7154441d1d87bd9c42d9a50b0"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.DSPGraphModule.dll",
+      "size": 17920,
+      "sha256": "f31b6399fa169b3973c257c9250a2bec3734fe1ae85a17b115206d9044958197"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.DirectorModule.dll",
+      "size": 13312,
+      "sha256": "dee7f3988a3c3dc9ff6b9b9aae9f0506c6d90fcd4afc581f52cad72cd7539e84"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.GameCenterModule.dll",
+      "size": 27136,
+      "sha256": "471f41d7ddbe6f3c7f8e201a4cd68fb2e8227b8ea1fcb4b50062c10841da209d"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.GridModule.dll",
+      "size": 13824,
+      "sha256": "ffdad551b362c15ec09b5b18f5c135c11cd5ee1b64e54e0b5a792b6a48c52fd1"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.HotReloadModule.dll",
+      "size": 8704,
+      "sha256": "96fcd4ae091f115bc75e1ba2847ac4a8b623f851b7f930f4b7f5d3455c65fa25"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.IMGUIModule.dll",
+      "size": 156160,
+      "sha256": "10fefeb0cd80584cb71f0b9fc024568ae261662487a0eaf351ebaef206e05e91"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.ImageConversionModule.dll",
+      "size": 12288,
+      "sha256": "eb4c9c86a7e8ccfe725870e74956a291119a0dd26786a7ed1620340761789ae4"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.InputLegacyModule.dll",
+      "size": 25600,
+      "sha256": "565c72e9a82dec16f45f43c97176dc6f8470d38adcec78fd146d696420483b49"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.InputModule.dll",
+      "size": 12288,
+      "sha256": "a7cc5015b925745e009d04de144e76777a09b62dbb652002c868a54e25f648c8"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.JSONSerializeModule.dll",
+      "size": 10752,
+      "sha256": "e22bd82a6ac4481dc9886edf3d0ccaa3f0d925abe4751cd74a6a46718a69b826"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.LocalizationModule.dll",
+      "size": 9728,
+      "sha256": "5df505b94a6b9a71a4a9276d309999e226357d7b5faa891e82e659663ddf5af4"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.ParticleSystemModule.dll",
+      "size": 134656,
+      "sha256": "dd76b8971e427fd4a85cd75ff7530b96c6459613a01172b4ffdcde54b4dc8650"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.PerformanceReportingModule.dll",
+      "size": 9216,
+      "sha256": "b1d42715a00bd41ceb3c92d732369c2d5ef32676f25d74b860c0ffb1a0dc5f12"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.Physics2DModule.dll",
+      "size": 105984,
+      "sha256": "75c2668222878975f38f740e1b28aecc659ba1ee1fb617b13d71339d1864377c"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.PhysicsModule.dll",
+      "size": 87040,
+      "sha256": "cf946cd516449fe482cdc7eabf307ce75ede68338281922f6833ad5cf2efe68a"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.ProfilerModule.dll",
+      "size": 8704,
+      "sha256": "31479ac33783b7199f69577a1f498ea9c3eaa4a3e18a3193fd64d629cb6c697a"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.ScreenCaptureModule.dll",
+      "size": 9728,
+      "sha256": "ffd92ffabdac34bf7e1c91d865bde30d7c76a8521c91425eae3eaa5bcab6d38b"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.SharedInternalsModule.dll",
+      "size": 19456,
+      "sha256": "a5042692910e427394029446a2bd552be13b35940db779c5d50f8a8a3a495413"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.SpriteMaskModule.dll",
+      "size": 10240,
+      "sha256": "f3a2e70054f2a878c20236c0129f86d03acb900667b57115311aab1f1cf5b7c7"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.SpriteShapeModule.dll",
+      "size": 13824,
+      "sha256": "615f52d0fea434ae699f936ce9cb37b8d1ceb01edf05bbacf4386a263b37c8b3"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.StreamingModule.dll",
+      "size": 9216,
+      "sha256": "362737ff4e081d8ff09c806204a2057e4c8c9ca6ab2f982256620c3a94ac3d7d"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.SubstanceModule.dll",
+      "size": 13312,
+      "sha256": "89f91a81edf3fbd4f370201424b69f3ecf8fb26c7d84db9e7460421d8287ce70"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.SubsystemsModule.dll",
+      "size": 16896,
+      "sha256": "382ff04d23da21e55ff654bcaf5fc4dca699c9fd69166bdc82007b5d5a403dd4"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.TLSModule.dll",
+      "size": 8704,
+      "sha256": "5d53e538a9df6ef5ce2b0fa6a2185bd97ec30a137f3827002527821021e68ee4"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.TerrainModule.dll",
+      "size": 80384,
+      "sha256": "e7e1f9dc050d6744640d707ef8413fc076fc741f3db4e715ebe8a2f6e4ae2995"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.TerrainPhysicsModule.dll",
+      "size": 9728,
+      "sha256": "18fcf064ac183a6a19163b717808562f23265c5062d67706c43d48cf837be40f"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.TextCoreModule.dll",
+      "size": 183808,
+      "sha256": "a082ea0634acb18f64026b406c389a659f7c71ae50d693929657e8864bf38bb5"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.TextRenderingModule.dll",
+      "size": 27648,
+      "sha256": "a92759e1f33d8146a64764218b39b5511b0467b8da6a64da745cc1a856d5a0c8"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.TilemapModule.dll",
+      "size": 25088,
+      "sha256": "1adfd8aef8023d7494b1cba8955b9d8cb45a8665799d9bd87be2d6d6af55eec2"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UIElementsModule.dll",
+      "size": 724480,
+      "sha256": "0ed0b6635267a089ac96fed8b9b549351bef1603c5f847b9051ff148748bb8bf"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UIModule.dll",
+      "size": 22528,
+      "sha256": "4878da3b2e3615c65599c6b0d9353eeac6dce798c14e4dd9f73825c246a1aeaa"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UNETModule.dll",
+      "size": 77312,
+      "sha256": "f2be799c58e5288c11f871b5762fb9c003a28c5af279d3ecc2cbb27031cd7c5a"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UmbraModule.dll",
+      "size": 8704,
+      "sha256": "8bc8ad3ee7d4ece7648aa54a17da2f23873c2408d1eff2c8674211893859225e"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UnityAnalyticsModule.dll",
+      "size": 32768,
+      "sha256": "105e282310f7cfbece9428d2da921abf8dacff2736bd11741c8676e3f2907903"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UnityConnectModule.dll",
+      "size": 10752,
+      "sha256": "95932f54db322a128624ee194b8b488b36ca06f891356837f4f2fd18501c866e"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UnityTestProtocolModule.dll",
+      "size": 8704,
+      "sha256": "989f7412f3607dce587c70596f1a95d8bc5bf5579b46eae97e775635233ddd29"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "size": 11776,
+      "sha256": "fc311180d0d8961b2e49f5d066a8f45318541ee73a28c74ea1a544814029fd24"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UnityWebRequestAudioModule.dll",
+      "size": 11264,
+      "sha256": "fac94c3b255cb69883459e88ccd0a4bd1d47d35c41f4d880fde3043fc1ee710f"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UnityWebRequestModule.dll",
+      "size": 43008,
+      "sha256": "e18b6150b7fd2a1d30720ed25a1145007f26d3822e4e53803821f190d6e79af0"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UnityWebRequestTextureModule.dll",
+      "size": 10752,
+      "sha256": "db6b311f6b8df73e6c61391fc0f9550fb7120d1db8a7c19daf07955eac511b40"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.UnityWebRequestWWWModule.dll",
+      "size": 19968,
+      "sha256": "c848fe6072994def748f595806497e14d55d8c42828f8d9d13d196cd5a4ab98c"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.VFXModule.dll",
+      "size": 38400,
+      "sha256": "c372a2fb3de51a0eb303ae233a685462b6039d9a79b83651dec352d94bc53923"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.VRModule.dll",
+      "size": 34816,
+      "sha256": "d34f62df9fdd9429522beb2876e55b8ad8d3c15cde73795803ed08be3a6151d8"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.VehiclesModule.dll",
+      "size": 12288,
+      "sha256": "5ff2e0df314b22fae3128d6b468e84cdbd2239a92953fa039aac1a5e5b495aa3"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.VideoModule.dll",
+      "size": 28672,
+      "sha256": "0ae979a0291602d0823851d4afe1b93a8c5cfbf61249b8e3e3675f43a2386768"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.WindModule.dll",
+      "size": 9728,
+      "sha256": "d493a1baad09801143f67c51bd41b9a04e0bd2d06d23e89d8e03d1294971431b"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.XRModule.dll",
+      "size": 53760,
+      "sha256": "a4a25660d390b0dcb95464fe4804ef31839d282391a31eb379ae517c23a75441"
+    },
+    {
+      "path": "BepInEx/unity-libs/UnityEngine.dll",
+      "size": 84992,
+      "sha256": "79e04323bf6c4715586f158e24b40be18cb754ad5da6c3d7b755b699df5cad5a"
+    },
+    {
+      "path": "doorstop_config.ini",
+      "size": 1881,
+      "sha256": "996bda4a6e4a105b2cd48a6e756bafb32178546394afd7b47ab5e199120c4052"
+    },
+    {
+      "path": "winhttp.dll",
+      "size": 26112,
+      "sha256": "d3b62f4c9c3e2196ef82603c52d6b98c043a0d6c125c081fd33d7ca3798b41b8"
+    }
+  ]
+}
