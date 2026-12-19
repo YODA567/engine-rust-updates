@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:07:55.1039743Z",
+  "generatedAt": "2026-12-19T21:19:47.7026902Z",
   "files": [
     {
       "path": "BepInEx/BepInEx.zip",
@@ -8,8 +8,8 @@
     },
     {
       "path": "BepInEx/ErrorLog.log",
-      "size": 128,
-      "sha256": "134596d854fa199682ae008c06f7f3c3af823395fab6dd0919e1e251eda5b8e7"
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "path": "BepInEx/LogOutput.1.log",
