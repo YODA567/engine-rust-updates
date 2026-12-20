@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:21:05.2398019Z",
+  "generatedAt": "2026-12-20T07:30:42.2980850Z",
   "files": [
     {
       "path": "BepInEx/BepInEx.zip",
@@ -928,8 +928,8 @@
     },
     {
       "path": "BepInEx/plugins/CustomLoadingScreen.dll",
-      "size": 13824,
-      "sha256": "a83a5356d862869562ad7c4ce1b20f7f207a3cab60ed856473a390c514e0e84c"
+      "size": 13312,
+      "sha256": "4e802a572ff7eb5a3255c5b002aa9397299f46c3b7630c7fefc579855210c131"
     },
     {
       "path": "BepInEx/plugins/CustomServerList.dll",
