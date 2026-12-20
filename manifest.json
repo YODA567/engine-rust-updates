@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:05:11.8270786Z",
+  "generatedAt": "2026-12-20T16:39:10.0487411Z",
   "files": [
     {
       "path": "BepInEx/BepInEx.zip",
@@ -935,6 +935,11 @@
       "path": "BepInEx/plugins/OptimizationTab.dll",
       "size": 24576,
       "sha256": "b9d7f8be7c96f0dcb21fd97c1e40488d723fe6c262a75bac4e62aec09754b30e"
+    },
+    {
+      "path": "BepInEx/plugins/ShippingClientLoader.dll",
+      "size": 9728,
+      "sha256": "2e760cc3de0d9004f7664d95b60b16fba2e524d6ed07f1bdf747b1f8bbebdac8"
     },
     {
       "path": "BepInEx/plugins/Test.dll",
