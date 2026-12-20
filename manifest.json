@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-20T09:23:55.2462546Z",
+  "generatedAt": "2026-12-20T12:58:35.5952966Z",
   "files": [
     {
       "path": "BepInEx/BepInEx.zip",
       "size": 18029618,
       "sha256": "463e1ddaaa428d2bef76f22d7c80b30fb684730325f395b2d176c552993ff09c"
+    },
+    {
+      "path": "BepInEx/ErrorLog.log",
+      "size": 128,
+      "sha256": "e6ba69732dc11b0b26d0acc509f0395ffbe030ad1fe1f1c883b920df5581fb50"
+    },
+    {
+      "path": "BepInEx/LogOutput.1.log",
+      "size": 2019,
+      "sha256": "14e9811782de05434134f65736a679256115a1fbaee865ad0d6aa6e93af1b22e"
     },
     {
       "path": "BepInEx/config/BepInEx.cfg",
@@ -920,6 +930,11 @@
       "path": "BepInEx/interop/netstandard.dll",
       "size": 2048,
       "sha256": "b84cae7c2ed5d0f4bd0f6a0b713d503af0a793231d5631b6268f944aa575a46a"
+    },
+    {
+      "path": "BepInEx/plugins/Choco.dll",
+      "size": 7168,
+      "sha256": "a8e3fe59f200060b99c4956f2fd4d9796c2146d6d54bcc4b5a1b46fdceafdfb6"
     },
     {
       "path": "BepInEx/plugins/CustomLoadingScreen.dll",
