@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:03:57.8635991Z",
+  "generatedAt": "2026-12-20T07:21:05.2398019Z",
   "files": [
     {
       "path": "BepInEx/BepInEx.zip",
@@ -35,6 +35,11 @@
       "path": "BepInEx/config/loading_bg.png",
       "size": 641130,
       "sha256": "1cedd103d47f22d112155d3a57c3d7f347640ad001e7e9ebc6b6c14c826b89b2"
+    },
+    {
+      "path": "BepInEx/config/news.txt",
+      "size": 13,
+      "sha256": "23d5a0b0a47c5c67975ead404deab7ccb12dfc3296e931505bf5ef712370ae73"
     },
     {
       "path": "BepInEx/core/0Harmony.dll",
@@ -923,8 +928,8 @@
     },
     {
       "path": "BepInEx/plugins/CustomLoadingScreen.dll",
-      "size": 9728,
-      "sha256": "55add68f5890ab7007a37954bc9f766e8ac2ad29ae7f0ffeb299bc7c94b27c1d"
+      "size": 13824,
+      "sha256": "a83a5356d862869562ad7c4ce1b20f7f207a3cab60ed856473a390c514e0e84c"
     },
     {
       "path": "BepInEx/plugins/CustomServerList.dll",
