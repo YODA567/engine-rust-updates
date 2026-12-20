@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:39:19.9484305Z",
+  "generatedAt": "2026-12-20T09:18:14.5424573Z",
   "files": [
     {
       "path": "BepInEx/BepInEx.zip",
@@ -933,8 +933,8 @@
     },
     {
       "path": "BepInEx/plugins/OptimizationTab.dll",
-      "size": 26112,
-      "sha256": "4fbfd8305ce4d87b25da095ecf09e610676b4f524d1ea5948f2ac80bbba9ed2f"
+      "size": 24576,
+      "sha256": "b9d7f8be7c96f0dcb21fd97c1e40488d723fe6c262a75bac4e62aec09754b30e"
     },
     {
       "path": "BepInEx/plugins/Test.dll",
