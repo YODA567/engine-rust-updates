@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:18:14.5424573Z",
+  "generatedAt": "2026-12-20T09:23:55.2462546Z",
   "files": [
     {
       "path": "BepInEx/BepInEx.zip",
@@ -18,8 +18,8 @@
     },
     {
       "path": "BepInEx/config/com.dragorust.optimization.cfg",
-      "size": 602,
-      "sha256": "cf99cb29b07c21579c2774bdfc920c939b3315afc8ec426ddba45aa91dd827b6"
+      "size": 495,
+      "sha256": "85b2d58b4becd939d390ed06648d6318444bd8bb8786de3b86bb1bceb0b17f0a"
     },
     {
       "path": "BepInEx/config/config.ini",
